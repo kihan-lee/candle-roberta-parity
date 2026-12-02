@@ -1,0 +1,15 @@
+target/
+__pycache__/
+*.pyc
+.venv/
+.ruff_cache/
+.DS_Store
+
+# downloaded checkpoints, datasets, and run outputs are never committed
+models/
+data/
+out/
+.cache/
+*.safetensors
+# random-init test fixture (about 100 KB), not a trained checkpoint
+!tests/fixtures/tiny/model.safetensors

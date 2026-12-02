@@ -1,0 +1,21 @@
+[project]
+name = "candle-roberta-parity-tools"
+version = "0.1.0"
+description = "PyTorch reference and comparison tools for the candle parity study"
+requires-python = ">=3.11"
+dependencies = [
+    "torch",
+    "transformers",
+    "tokenizers",
+    "safetensors",
+    "numpy",
+    "pyarrow",
+    "huggingface_hub",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]

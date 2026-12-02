@@ -1,0 +1,13 @@
+{
+  "torch": "2.15.0",
+  "add == fp32 sum rounded to nearest": 1.0,
+  "linear == (exact product + bias) rounded once": 1.0,
+  "linear == product rounded, then + bias rounded": 0.7240803837776184,
+  "layer_norm == fp32 two-pass rounded once": 1.0,
+  "gelu == fp32 gelu rounded once": 1.0,
+  "tanh == fp32 tanh rounded once": 1.0,
+  "softmax == fp32 softmax rounded once": 1.0,
+  "attention == fp32 throughout, output rounded once": 0.6607530117034912,
+  "attention == fp32 scores and softmax, probabilities rounded": 0.5434027910232544,
+  "attention == bf16 matmul, softmax, matmul step by step": 0.45458984375
+}
